@@ -1,0 +1,11 @@
+{
+  "name": "sprites",
+  "displayName": "Sprites",
+  "version": "1.0.0",
+  "description": "Sprites is an AI marketing agent: analyze, optimize and launch ads, SEO and content across Google Ads, Meta Ads, LinkedIn Ads, TikTok, Reddit, Microsoft Ads, Search Console, Shopify and Google Business Profile. Every change comes back for your approval first.",
+  "author": { "name": "Sprites", "email": "siamak@spritesai.com" },
+  "homepage": "https://www.sprites.ai/mcp",
+  "license": "MIT",
+  "keywords": ["marketing", "google-ads", "meta-ads", "linkedin-ads", "seo", "ppc", "mcp"],
+  "logo": "assets/logo.png"
+}

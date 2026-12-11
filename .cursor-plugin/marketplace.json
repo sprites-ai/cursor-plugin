@@ -1,0 +1,8 @@
+{
+  "name": "sprites",
+  "owner": { "name": "Sprites", "email": "siamak@spritesai.com" },
+  "metadata": { "description": "Sprites: the AI marketing agent for your ad accounts, SEO and content", "version": "1.0.0" },
+  "plugins": [
+    { "name": "sprites", "source": "./plugins/sprites", "description": "Analyze, optimize and launch Google, Meta, LinkedIn, TikTok, Reddit and Microsoft ads, SEO and content from Cursor" }
+  ]
+}
